@@ -89,10 +89,10 @@
     json5 "^2.2.3"
     semver "^6.3.1"
 
-"@babel/eslint-parser@8.1.5":
-  version "8.1.5"
-  resolved "https://registry.yarnpkg.com/@babel/eslint-parser/-/eslint-parser-8.1.5.tgz#ed4fe649d9f2e3386ad117c26af70da607b7f1ae"
-  integrity sha512-valPAUdNCdijlV2TcRZeA+d5e1Q4F8yqEX8xNV//Qe11l7QVdiSCq1Pj3Ey874MLzWpYQuWCNwG8TboC3jIDFw==
+"@babel/eslint-parser@8.1.7":
+  version "8.1.7"
+  resolved "https://registry.yarnpkg.com/@babel/eslint-parser/-/eslint-parser-8.1.7.tgz#929e7487e7af8332c6a35fb7007dbcc77b252611"
+  integrity sha512-yIpiffZ/vomatGRl2fDpc64hQoZclblHyo4V/xgW24y9oKG6D/JFBYvNYkb1FP3A2qvRm+3jlIdASnzCCWy7wg==
   dependencies:
     eslint-scope "^9.1.0"
     eslint-visitor-keys "^5.0.0"
